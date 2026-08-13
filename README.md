@@ -38,7 +38,7 @@ Text Preprocessing
        Linear SVM
             ↓
     Emotion Prediction
-
+```
 ### 1. Text Preprocessing
 
 Before classification, the input text is cleaned and normalized to improve the quality of the extracted features.
@@ -96,8 +96,8 @@ The classifier is configured with:
 LinearSVC(
     C=1,
     class_weight="balanced"
-) ```
-
+) 
+```
 ### 6. Emotion Classes
 
 The model classifies text into six emotion categories:
@@ -111,9 +111,7 @@ The model classifies text into six emotion categories:
 | 4 | Fear |
 | 5 | Surprise |
 
----
-
-## 📊 Dataset
+## Dataset
 
 The project uses the **Emotion dataset**, containing 20,000 text examples divided into three predefined splits.
 
@@ -134,8 +132,6 @@ The dataset contains six emotion categories:
 - Surprise
 
 The training set is used to train the TF-IDF feature extractors and Linear SVM classifier, while the validation set is used to evaluate model performance.
-
----
 
 ## 📈 Model Performance
 
@@ -158,8 +154,6 @@ The final hybrid Word + Character TF-IDF model achieved **90.2% validation accur
 | Fear | 0.86 | 0.84 | 0.85 |
 | Surprise | 0.78 | 0.84 | 0.81 |
 
----
-
 ## 🖥️ Application Workflow
 
 ```text
@@ -176,8 +170,8 @@ Linear SVM Classifier
 Predicted Emotion
        ↓
 Emotion Scores and Explanation
-
-## 🛠️ Technologies Used
+```
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -189,9 +183,7 @@ Emotion Scores and Explanation
 | Streamlit | Interactive web application |
 | Pandas | Data processing |
 
----
-
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 ### 1. Clone the repository
 
@@ -230,6 +222,6 @@ These scores represent the relative output of the classifier's decision function
 
 ### Author
 
-Sahithi Reddy
+## Sahithi Reddy
 
 Computer Science Engineering Graduate
